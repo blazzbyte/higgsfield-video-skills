@@ -1,0 +1,418 @@
+{
+ "version": 1,
+ "title": "Ejemplo híbrido: por qué la batería del celular dura cada vez menos",
+ "brief": {
+  "goal": "por qué la batería de un celular pierde capacidad y qué la cuida; cierre: suscríbete para el video largo",
+  "audience": "usuarios de celular (hispanohablantes)",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 45,
+  "duration_mode": "max",
+  "language": "es",
+  "budget_credits": 60,
+  "format": "hybrid_motion"
+ },
+ "factual": {
+  "is_factual": true,
+  "real_people": false,
+  "sources": [
+   {
+    "claim": "Usar o cargar el teléfono a más de 35 °C de temperatura ambiente puede reducir para siempre la vida de la batería",
+    "url": "https://support.apple.com/en-gb/105105",
+    "checked": "2026-12-08"
+   },
+   {
+    "claim": "Lo peor para una batería de litio es mantenerla llena (100 %) a temperatura alta; las cargas parciales alargan su vida; no necesita descargas completas (no tiene efecto memoria)",
+    "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+    "checked": "2026-12-08"
+   }
+  ]
+ },
+ "style": {
+  "look": "doc_realism",
+  "picture_words": "everyday city light, natural daylight, realistic phone photo, shallow depth of field",
+  "motion_line": "static camera; small natural movement; the action happens in the first 4 seconds",
+  "motion": {
+   "spec": "hybrid_motion.json",
+   "kit": "viral_explainer",
+   "accent": "#3DDC84"
+  }
+ },
+ "voice": {
+  "mode": "tts",
+  "provider": "higgsfield",
+  "model": "text2speech_v2",
+  "variant": "elevenlabs",
+  "voice_type": "preset",
+  "voice_id": "(choose)",
+  "pieces": [
+   {
+    "id": "P01",
+    "text": "¿Tu celular ya no dura nada?"
+   },
+   {
+    "id": "P02",
+    "text": "No es tu imaginación: la batería se desgasta con el tiempo."
+   },
+   {
+    "id": "P03",
+    "text": "Y hay dos cosas que la gastan más rápido que el uso diario."
+   },
+   {
+    "id": "P04",
+    "text": "La primera es el calor: sobre 35 grados, puede perder capacidad para siempre.",
+    "tts_text": "La primera es el calor: sobre treinta-y-cinco grados, puede perder capacidad para siempre."
+   },
+   {
+    "id": "P05",
+    "text": "La segunda es dejarla al cien por ciento durante horas, sobre todo si se calienta."
+   },
+   {
+    "id": "P06",
+    "text": "Lo que la cuida es cargarla a ratos, sin llevarla siempre al límite."
+   },
+   {
+    "id": "P07",
+    "text": "Y no hace falta descargarla por completo: las baterías de litio no tienen memoria."
+   },
+   {
+    "id": "P08",
+    "text": "Si quieres que tu batería dure años, suscríbete."
+   },
+   {
+    "id": "P09",
+    "text": "Muy pronto haremos un video completo con los ajustes que sí funcionan."
+   }
+  ]
+ },
+ "characters": [
+  {
+   "id": "kai",
+   "role": "estudiante cuyo celular se apaga a media tarde",
+   "states": [
+    "frustrated",
+    "surprised",
+    "relieved"
+   ],
+   "ref": null,
+   "casting_model": "nano_banana_2",
+   "takes": 2
+  }
+ ],
+ "locations": [
+  {
+   "id": "stop",
+   "description": "city bus stop at midday, metal bench in hard sunlight, traffic blurred behind",
+   "ref": null
+  },
+  {
+   "id": "room",
+   "description": "small student room in the evening, desk by a window, warm lamp",
+   "ref": null
+  }
+ ],
+ "shots": [
+  {
+   "id": "SH01",
+   "piece": "P01",
+   "pieces": [
+    "P01"
+   ],
+   "starts_at": {
+    "piece": "P01",
+    "at": "start",
+    "offset_f": -6
+   },
+   "demonstrates": "La frustración: el celular se apaga en plena calle mientras el aviso de batería baja aparece (capa web).",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "kai",
+     "state": "frustrated",
+     "action": "looks at his phone, taps it twice, sighs and lowers it"
+    }
+   ],
+   "location": "stop",
+   "prompt": {
+    "frame": "(use the casting frame CAST-kai as is)",
+    "motion": "Static camera at chest height. He taps the dark phone screen twice, sighs and lowers the phone; a bus passes blurred behind him. The action happens in the first 4 seconds."
+   },
+   "frame_from": "CAST-kai",
+   "motion_scenes": [
+    "S1"
+   ],
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 6,
+   "audio": "none",
+   "fallback": "still_motion",
+   "ack": [
+    "label"
+   ],
+   "ack_reason": "escena ilustrativa con una persona ficticia, no recrea un hecho real"
+  },
+  {
+   "id": "SH02",
+   "piece": "P02",
+   "pieces": [
+    "P02",
+    "P03"
+   ],
+   "starts_at": {
+    "piece": "P02",
+    "at": "start"
+   },
+   "demonstrates": "La batería se desgasta: la salud baja de 100 % a 80 %, y se anuncian dos causas.",
+   "technique": "motion",
+   "motion_scenes": [
+    "S2",
+    "S3"
+   ],
+   "seconds": 7.5,
+   "audio": "none"
+  },
+  {
+   "id": "SH03",
+   "piece": "P04",
+   "pieces": [
+    "P04"
+   ],
+   "starts_at": {
+    "piece": "P04",
+    "word": "La"
+   },
+   "demonstrates": "El calor: él toma el celular que estuvo al sol y lo suelta un instante porque quema; 35 °C en la capa web.",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "kai",
+     "state": "surprised",
+     "action": "picks up his phone from the sunlit bench and pulls his hand back"
+    }
+   ],
+   "location": "stop",
+   "prompt": {
+    "frame": "The same young man as in the reference image (same face, same short curly black hair, same faded olive overshirt), the same bus stop at midday. Close shot of his hand reaching for his phone lying screen-down on the metal bench in hard sunlight. 35mm lens, natural skin texture, realistic phone photo. No readable text anywhere, no logos.",
+    "motion": "Static camera. He picks the phone up, pulls his hand back for a second as if it were hot, then holds it by the edges. The action happens in the first 4 seconds."
+   },
+   "motion_scenes": [
+    "S4"
+   ],
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 6,
+   "audio": "none",
+   "fallback": "still_motion",
+   "ack": [
+    "label"
+   ],
+   "ack_reason": "escena ilustrativa con una persona ficticia, no recrea un hecho real"
+  },
+  {
+   "id": "SH04",
+   "piece": "P05",
+   "pieces": [
+    "P05",
+    "P06"
+   ],
+   "starts_at": {
+    "piece": "P05",
+    "word": "La"
+   },
+   "demonstrates": "La segunda causa (100 % por horas) y lo que la cuida: cargas cortas, sin ir siempre al límite.",
+   "technique": "motion",
+   "motion_scenes": [
+    "S5",
+    "S6"
+   ],
+   "seconds": 9,
+   "audio": "none"
+  },
+  {
+   "id": "SH05",
+   "piece": "P07",
+   "pieces": [
+    "P07"
+   ],
+   "starts_at": {
+    "piece": "P07",
+    "word": "Y"
+   },
+   "demonstrates": "Un mito menos: no hace falta descargarla del todo (sin efecto memoria).",
+   "technique": "motion",
+   "motion_scenes": [
+    "S7"
+   ],
+   "seconds": 4.5,
+   "audio": "none"
+  },
+  {
+   "id": "SH06",
+   "piece": "P08",
+   "pieces": [
+    "P08"
+   ],
+   "starts_at": {
+    "piece": "P08",
+    "word": "Si"
+   },
+   "demonstrates": "El alivio: de noche, su celular carga tranquilo a su lado; la invitación a suscribirse (botón web).",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "kai",
+     "state": "relieved",
+     "action": "glances at the charging phone, leans back and smiles"
+    }
+   ],
+   "location": "room",
+   "prompt": {
+    "frame": "The same young man as in the reference image (same face, same short curly black hair, same faded olive overshirt), a small student room in the evening, warm desk lamp, his phone charging face-down next to a notebook. Medium shot at desk height, realistic phone photo, natural skin texture. No readable text anywhere, no logos.",
+    "motion": "Static camera at desk height. He glances at the phone, leans back in his chair and smiles slightly. The action happens in the first 4 seconds."
+   },
+   "motion_scenes": [
+    "S8"
+   ],
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 6,
+   "audio": "none",
+   "fallback": "still_motion",
+   "ack": [
+    "label"
+   ],
+   "ack_reason": "escena ilustrativa con una persona ficticia, no recrea un hecho real"
+  },
+  {
+   "id": "SH07",
+   "piece": "P09",
+   "pieces": [
+    "P09"
+   ],
+   "starts_at": {
+    "piece": "P09",
+    "word": "Muy"
+   },
+   "demonstrates": "La promesa del próximo video: los ajustes que sí funcionan.",
+   "technique": "motion",
+   "motion_scenes": [
+    "S9"
+   ],
+   "seconds": 4,
+   "audio": "none"
+  }
+ ],
+ "captions": {
+  "mode": "motion",
+  "style": "viral_accumulate",
+  "keywords": [
+   "batería",
+   "calor",
+   "cien",
+   "ratos",
+   "memoria",
+   "suscríbete"
+  ]
+ },
+ "music": {
+  "mode": "generate",
+  "provider": "higgsfield",
+  "model": "elevenlabs_music_v2_5",
+  "prompt": "light, curious minimal electronic beat for a tips reel, 100 bpm, soft plucks, warm bass, no vocals, steady energy, no fade-out",
+  "duck_db": -10,
+  "level_db": -9
+ },
+ "sfx": [
+  {
+   "from": "motion_cues",
+   "kit": "sfx_kit"
+  }
+ ],
+ "graphics": [],
+ "jobs": [
+  {
+   "id": "CAST-kai",
+   "phase": "refs",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 2
+  },
+  {
+   "id": "SH01-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 6,
+   "count": 1
+  },
+  {
+   "id": "SH03-frame",
+   "phase": "frames",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 1
+  },
+  {
+   "id": "SH03-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 6,
+   "count": 1
+  },
+  {
+   "id": "SH06-frame",
+   "phase": "frames",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 1
+  },
+  {
+   "id": "SH06-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 6,
+   "count": 1
+  },
+  {
+   "id": "VOICE-try",
+   "phase": "audio",
+   "model": "text2speech_v2",
+   "settings": "elevenlabs,one line",
+   "count": 3
+  },
+  {
+   "id": "VOICE",
+   "phase": "audio",
+   "model": "text2speech_v2",
+   "settings": "elevenlabs,whole script",
+   "count": 1
+  },
+  {
+   "id": "MUSIC",
+   "phase": "audio",
+   "model": "elevenlabs_music_v2_5",
+   "settings": "instrumental",
+   "seconds": 45,
+   "count": 1
+  }
+ ]
+}

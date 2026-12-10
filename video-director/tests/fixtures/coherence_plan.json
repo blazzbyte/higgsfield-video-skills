@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "title": "Tres noches sin dormir",
+ "brief": {
+  "goal": "true-style short story for Reels",
+  "audience": "general, Spanish speakers",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 20,
+  "duration_mode": "max",
+  "language": "es",
+  "budget_credits": 200
+ },
+ "factual": {
+  "is_factual": false,
+  "real_people": false,
+  "sources": []
+ },
+ "style": {
+  "look": "doc_realism"
+ },
+ "voice": {
+  "mode": "tts",
+  "provider": "higgsfield",
+  "voice_id": "(choose)",
+  "pieces": [
+   {
+    "id": "A",
+    "text": "Ethan llevaba tres noches sin dormir.",
+    "target_s": 0.4
+   },
+   {
+    "id": "B",
+    "text": "Nadie en la clínica le creía que algo andaba mal.",
+    "target_s": 3.4
+   },
+   {
+    "id": "C",
+    "text": "Hasta que una doctora decidió repetir el análisis.",
+    "target_s": 8.2
+   },
+   {
+    "id": "D",
+    "text": "Esa noche durmió tranquilo, porque alguien vigila por él.",
+    "target_s": 13.5
+   }
+  ]
+ },
+ "characters": [
+  {
+   "id": "ethan",
+   "role": "protagonist, exhausted patient who is finally heard",
+   "states": [
+    "tired",
+    "worried",
+    "relieved"
+   ],
+   "spec": "ethan_cast.json#ethan",
+   "ref": null
+  },
+  {
+   "id": "doctor",
+   "role": "the doctor who listens",
+   "states": [
+    "focused",
+    "kind"
+   ],
+   "spec": "ethan_cast.json#doctor",
+   "ref": null
+  },
+  {
+   "id": "dog",
+   "role": "his dog, who watches over him 24/7",
+   "states": [
+    "alert",
+    "asleep"
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "id": "clinic",
+   "description": "small public clinic, pale green walls",
+   "ref": null
+  },
+  {
+   "id": "street",
+   "description": "bus stop on a city street at dusk, drizzle",
+   "ref": null,
+   "plate": false
+  }
+ ],
+ "shots": [
+  {
+   "id": "SH01",
+   "piece": "A",
+   "starts_at": {
+    "piece": "A",
+    "at": "start",
+    "offset_f": -6
+   },
+   "demonstrates": "He is exhausted: dark circles, slow blink, waiting alone.",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "ethan",
+     "state": "bored",
+     "action": "sits on the examination table and rubs his eyes slowly"
+    }
+   ],
+   "location": "clinic",
+   "prompt": {
+    "frame": "(casting frame)",
+    "motion": "Handheld documentary camera, small natural drift. He rubs his eyes slowly, then stares at the floor; the paper sheet crinkles under him."
+   },
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 4,
+   "audio": "none",
+   "frame_from": "CAST-ethan"
+  },
+  {
+   "id": "SH02",
+   "piece": "B",
+   "starts_at": {
+    "piece": "B",
+    "word": "Nadie"
+   },
+   "demonstrates": "He is dismissed: a nurse's hand slides a leaflet to him and leaves.",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "ethan",
+     "state": "worried",
+     "action": "looks up as a hand places a plain folded leaflet next to him"
+    }
+   ],
+   "location": "clinic",
+   "prompt": {
+    "frame": "The same man as in the reference image, same clinic; a hand in a blue scrub sleeve places a plain folded leaflet on the table beside him. No readable text. A poster on the wall with a clinic logo.",
+    "motion": "Handheld. The hand withdraws out of frame; he looks at the leaflet without picking it up."
+   },
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 4,
+   "audio": "none"
+  },
+  {
+   "id": "SH03",
+   "piece": "C",
+   "starts_at": {
+    "piece": "C",
+    "word": "Hasta"
+   },
+   "demonstrates": "Someone finally pays attention: the doctor reads his chart and frowns, then looks up at him.",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "doctor",
+     "state": "focused",
+     "action": "reads a paper chart, frowns, looks up"
+    }
+   ],
+   "location": "clinic",
+   "prompt": {
+    "frame": "(doctor casting frame)",
+    "motion": "Slow push-in. She turns a page of the chart, frowns, then looks up toward the patient off-camera."
+   },
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 4,
+   "audio": "none",
+   "frame_from": "CAST-doctor"
+  },
+  {
+   "id": "SH04",
+   "piece": "C",
+   "starts_at": {
+    "piece": "C",
+    "word": "repetir"
+   },
+   "demonstrates": "The test is repeated: a blood sample tube is labelled by hand (no readable text).",
+   "technique": "i2v",
+   "characters": [],
+   "location": "clinic",
+   "prompt": {
+    "frame": "Close-up of gloved hands placing a blood sample tube into a rack in a small clinic, cool fluorescent light. No readable text, no labels with letters.",
+    "motion": "The tube slides into the rack; a slight focus pull to the next tube."
+   },
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "kling3_0"
+   },
+   "seconds": 3,
+   "audio": "none",
+   "technique_note": "silent insert",
+   "settings": {
+    "clip": "std,sound off"
+   }
+  },
+  {
+   "id": "SH05",
+   "piece": "D",
+   "starts_at": {
+    "piece": "D",
+    "word": "Esa"
+   },
+   "demonstrates": "He is calm now: waiting for the bus at dusk, he breathes out and almost smiles.",
+   "technique": "i2v",
+   "characters": [
+    {
+     "id": "ethan",
+     "state": "relieved",
+     "action": "breathes out, shoulders drop, a small smile"
+    },
+    {
+     "id": "dog",
+     "state": "asleep",
+     "action": "asleep at his feet"
+    }
+   ],
+   "location": "street",
+   "prompt": {
+    "frame": "(carry_street prompt)",
+    "motion": "Handheld documentary camera. Drizzle, headlights pass behind him; he exhales, his shoulders drop and a small smile appears."
+   },
+   "model": {
+    "frame": "nano_banana_2",
+    "clip": "minimax_h3"
+   },
+   "settings": {
+    "clip": "2K"
+   },
+   "seconds": 5,
+   "audio": "none"
+  }
+ ],
+ "captions": {
+  "mode": "karaoke",
+  "keywords": [
+   "dormir",
+   "repetir",
+   "tranquilo"
+  ],
+  "max_chars": 24
+ },
+ "music": {
+  "mode": "generate",
+  "prompt": "sparse felt piano, tense then hopeful",
+  "duck_db": -9,
+  "level_db": -8
+ },
+ "sfx": [
+  {
+   "shot": "SH01",
+   "offset_s": 0.2,
+   "prompt": "fluorescent light hum, distant clinic chatter",
+   "gain_db": -22
+  },
+  {
+   "shot": "SH05",
+   "offset_s": 0.0,
+   "prompt": "light rain and passing cars at dusk",
+   "gain_db": -20
+  }
+ ],
+ "jobs": [
+  {
+   "id": "CAST-ethan",
+   "phase": "refs",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 2
+  },
+  {
+   "id": "CAST-doctor",
+   "phase": "refs",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 2
+  },
+  {
+   "id": "SH01-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 4,
+   "count": 1
+  },
+  {
+   "id": "SH02-frame",
+   "phase": "frames",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 1
+  },
+  {
+   "id": "SH02-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 4,
+   "count": 1
+  },
+  {
+   "id": "SH03-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 4,
+   "count": 1
+  },
+  {
+   "id": "SH04-frame",
+   "phase": "frames",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 1
+  },
+  {
+   "id": "SH04-clip",
+   "phase": "clips",
+   "model": "kling_o3_flf",
+   "settings": "",
+   "seconds": 3,
+   "count": 1
+  },
+  {
+   "id": "SH05-frame",
+   "phase": "frames",
+   "model": "nano_banana_2",
+   "settings": "2k image",
+   "count": 1
+  },
+  {
+   "id": "SH05-clip",
+   "phase": "clips",
+   "model": "minimax_h3",
+   "settings": "2K",
+   "seconds": 5,
+   "count": 1
+  }
+ ]
+}

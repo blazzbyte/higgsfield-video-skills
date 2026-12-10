@@ -1,0 +1,67 @@
+{
+ "look": "doc_realism",
+ "characters": [
+  {
+   "id": "ethan",
+   "name": "Ethan",
+   "role_noun": "the patient",
+   "person": "a man",
+   "age": "early thirties",
+   "demeanour": "ordinary and tired",
+   "anchors": {
+    "hair": "short messy dark brown hair",
+    "facial_hair": "light stubble",
+    "marks": "faint dark circles",
+    "build": "slim"
+   },
+   "strong_anchor": "messy dark brown hair",
+   "wardrobe": "a plain white crew-neck t-shirt",
+   "framing": "medium close-up",
+   "pose": "sits on the edge of an examination table",
+   "first_location": {
+    "place": "a small public clinic",
+    "details": "pale green walls, a paper sheet on the table, a blood-pressure cuff on the wall behind him",
+    "light": "cool fluorescent light from above mixed with grey daylight from a window on the left"
+   },
+   "gaze": "looks slightly off-camera, waiting",
+   "later": [
+    {
+     "id": "street",
+     "place": "under a bus-stop shelter on a city street at dusk",
+     "details": "light drizzle",
+     "light": "sodium street lights and blurred headlights behind him",
+     "action": "He stands holding a small plain white paper bag, looking down the street",
+     "wardrobe_add": "a dark grey zip jacket over it",
+     "framing": "medium shot"
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "name": "Dr. Lucía Ramos",
+   "role_noun": "the doctor",
+   "person": "a woman",
+   "age": "early thirties",
+   "anchors": {
+    "hair": "long black hair in a low bun",
+    "facial_hair": "",
+    "glasses": "thin metal glasses",
+    "build": "medium"
+   },
+   "wardrobe": "a white coat over a navy crew-neck top",
+   "first_location": {
+    "place": "the same small public clinic",
+    "details": "standing by a desk with a closed laptop",
+    "light": "cool fluorescent light from above"
+   },
+   "pose": "stands, reading a paper chart",
+   "gaze": "looks at the patient"
+  }
+ ],
+ "scenes": [
+  [
+   "ethan",
+   "doctor"
+  ]
+ ]
+}
